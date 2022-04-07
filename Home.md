@@ -6,4 +6,3 @@ TODO:
 * Update apidocs to show correct information (body/query parameters, responses, etc.)
 * Refactor king status to crown
 * Refactor coins to gold
-* Improve code readability
